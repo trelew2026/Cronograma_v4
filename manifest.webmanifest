@@ -1,0 +1,9 @@
+{
+  "name": "XIX SAPP · 58 AASP-TPS · Trelew 2026",
+  "short_name": "SAPP 2026",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#DED7CA",
+  "theme_color": "#DED7CA",
+  "lang": "es"
+}
